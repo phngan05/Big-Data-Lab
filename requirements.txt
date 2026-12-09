@@ -1,0 +1,8 @@
+pyspark==4.3.0
+confluent-kafka
+ipykernel
+jupyter
+numpy
+pandas==2.3.3
+kagglehub
+graphframes
